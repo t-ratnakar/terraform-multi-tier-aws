@@ -1,10 +1,3 @@
-Here is the **ENTIRE README (full detailed version)** in **pure code format** — clean, copy-paste ready for GitHub.
-
----
-
-# ✅ **FULL README.md (COMPLETE VERSION IN CODE BLOCK)**
-
-```markdown
 # Terraform Multi-Tier AWS Infrastructure (Project 2)
 
 Infrastructure-as-Code project using **Terraform** to deploy a **multi-tier architecture on AWS**, including:
@@ -229,30 +222,3 @@ You can describe this project as:
 * Configured **remote Terraform backend (S3)** for production-style state management
 
 ---
-
-## 🏁 Future Enhancements
-
-* Add Application Load Balancer (ALB)
-* Use Auto Scaling Group
-* Integrate Secrets Manager for DB credentials
-* Add CI/CD using GitHub Actions (`terraform fmt`, `validate`, `plan`)
-
----
-
-## 👤 Author
-
-* Your Name
-* GitHub: [https://github.com/](https://github.com/)<your-username>
-
-```
-
----
-
-If you want, I can also generate:
-
-✅ A **short README**  
-✅ A **GitHub project description**  
-✅ A **LinkedIn post describing this project**  
-
-Just tell me!
-```
